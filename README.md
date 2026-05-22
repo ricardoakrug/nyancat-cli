@@ -9,14 +9,13 @@ The animation auto-scales to fill your terminal and uses half-block glyphs
 (`▀`/`▄`) so the pixels stay square, looking right from a standard 70/80-column
 window up to a full-screen one.
 
-## Install globally (the `nyan` command)
+## Install (the `nyan` command)
 
-Install with [`uv tool`](https://docs.astral.sh/uv/guides/tools/):
+No clone needed. Install straight from GitHub with
+[`uv tool`](https://docs.astral.sh/uv/guides/tools/):
 
 ```bash
-uv tool install .                       # from a local clone
-# or straight from git:
-uv tool install git+https://github.com/<you>/nyancat-cli
+uv tool install git+https://github.com/ricardoakrug/nyancat-cli
 ```
 
 This puts a `nyan` command on your PATH:
@@ -32,12 +31,13 @@ screen contents (it runs in the alternate screen buffer).
 Upgrade with `uv tool upgrade nyancat-cli`; remove with `uv tool uninstall nyancat-cli`.
 If `nyan` isn't found afterwards, run `uv tool update-shell` and restart your shell.
 
-## Run without installing
+## Run once, without installing
 
 ```bash
-uv run nyancat.py            # animation + song
-uv run nyancat.py --no-sound # mute
+uvx --from git+https://github.com/ricardoakrug/nyancat-cli nyan
 ```
+
+Or from a local clone: `uv run nyancat.py` (add `--no-sound` to mute).
 
 ## Requirements
 
