@@ -1,0 +1,8 @@
+# Third-party audio (download from Newgrounds and generate locally; see README).
+nyan.wav
+*.mp3
+*.m4a
+
+# Python
+__pycache__/
+*.pyc

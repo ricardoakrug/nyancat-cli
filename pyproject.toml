@@ -1,0 +1,19 @@
+[project]
+name = "nyancat-cli"
+version = "0.1.0"
+description = "Terminal Nyancat repainted in gruvbox, with an 8-bit soundtrack."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+nyan = "nyancat:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# Single-module layout: ship the runtime and the generated frame data only.
+# nyan.wav is third-party audio installed at runtime via `nyan --set-song`.
+[tool.hatch.build.targets.wheel]
+include = ["nyancat.py", "frames.py"]
