@@ -1,5 +1,7 @@
 # nyancat-cli 🐱🌈
 
+![nyancat-cli flying in the terminal](nyan.gif)
+
 A terminal Nyancat for macOS: the classic Pop-Tart cat repainted in a
 **gruvbox dark** palette and flying over a transparent sky, with an
 **8-bit crunched** soundtrack. Pure Python, standard library only,
